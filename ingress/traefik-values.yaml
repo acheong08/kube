@@ -17,7 +17,7 @@ updateStrategy:
 ports:
   websecure:
     port: 8444
-    exposedPort: 443
+    exposedPort: 8444
     forwardedHeaders:
       insecure: true
     proxyProtocol:
