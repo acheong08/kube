@@ -8,7 +8,7 @@
  image:
    repository: vaultwarden/server
    tag: latest
-   pullPolicy: IfNotPresent
+   pullPolicy: Always
 
  service:
    type: ClusterIP

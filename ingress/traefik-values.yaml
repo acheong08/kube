@@ -23,6 +23,8 @@ ports:
     proxyProtocol:
       insecure: true
   web:
+    port: 8445
+    exposedPort: 8445
     forwardedHeaders:
       insecure: true
     proxyProtocol:

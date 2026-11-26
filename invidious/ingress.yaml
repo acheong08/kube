@@ -173,14 +173,14 @@ data:
             @proxy-routes {
               expression `path_regexp('^/(vi/|vi_webp/|sb/|ggpht/|a/|ytc/)')`
             }
-            @api-blocked {
-                path /api/v1/*
-                not expression `path_regexp('^/api/v1/(stats|comments|storyboard|annotations|auth)')`
-            }
+            #@api-blocked {
+            #    path /api/v1/*
+            #    not expression `path_regexp('^/api/v1/(stats|comments|storyboard|annotations|auth)')`
+            #}
 
-            handle @api-blocked {
-                respond "API endpoint blocked" 403
-            }
+            #handle @api-blocked {
+            #    respond "API endpoint blocked" 403
+            #}
 
             handle /supersecretlink {
                 header +Set-Cookie "ImAHuman=true"
